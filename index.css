@@ -1,0 +1,68 @@
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #020617 0%, #0f172a 55%, #111827 100%);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.glass-panel {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 20px 60px rgba(2, 6, 23, 0.28);
+}
+
+.glass-accent {
+  background: rgba(129, 140, 248, 0.14);
+  border: 1px solid rgba(129, 140, 248, 0.35);
+  box-shadow: 0 0 22px rgba(129, 140, 248, 0.18);
+}
+
+.text-main {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.text-soft {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.ritual-scroll {
+  scrollbar-width: none;
+}
+
+.ritual-scroll::-webkit-scrollbar {
+  display: none;
+}
